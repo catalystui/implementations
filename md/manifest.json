@@ -23,6 +23,10 @@
                         {
                             "title": "lib-crystal-c",
                             "path": "/implementations/lib-crystal-c/"
+                        },
+                        {
+                            "title": "lib-arcane-c",
+                            "path": "/implementations/lib-arcane-c/"
                         }
                     ]
                 },
