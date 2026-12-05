@@ -25,8 +25,28 @@
                             "path": "/implementations/lib-crystal-c/"
                         },
                         {
+                            "title": "lib-lumen-c",
+                            "path": "/implementations/lib-lumen-c/"
+                        },
+                        {
+                            "title": "lib-fabric-c",
+                            "path": "/implementations/lib-fabric-c/"
+                        },
+                        {
+                            "title": "lib-prism-c",
+                            "path": "/implementations/lib-prism-c/"
+                        },
+                        {
+                            "title": "lib-horizon-c",
+                            "path": "/implementations/lib-horizon-c/"
+                        },
+                        {
                             "title": "lib-arcane-c",
                             "path": "/implementations/lib-arcane-c/"
+                        },
+                        {
+                            "title": "lib-ledjil-c",
+                            "path": "/implementations/lib-ledjil-c/"
                         }
                     ]
                 },
