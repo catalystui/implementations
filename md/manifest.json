@@ -5,6 +5,16 @@
             "path": "/"
         },
         {
+            "title": "Compilers",
+            "path": "/compilers/",
+            "children": [
+                {
+                    "title": "ccsc",
+                    "path": "/implementations/ccsc/"
+                }
+            ]
+        },
+        {
             "title": "Ecosystem",
             "path": "/ecosystem/",
             "children": [
@@ -53,10 +63,6 @@
                         {
                             "title": "lib-i18n-csharp",
                             "path": "/implementations/lib-i18n-csharp/"
-                        },
-                        {
-                            "title": "ccsc",
-                            "path": "/implementations/ccsc/"
                         }
                     ]
                 }
