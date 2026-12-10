@@ -2,7 +2,7 @@
 
 The directory of projects and libraries in the CatalystUI ecosystem, hosted at [catalystui.org/implementations](https://www.catalystui.org/implementations/).
 
-This repository contains the Implementations landing page, ecosystem index, and top-level navigation. Individual libraries maintain their own documentation in a `docs/` folder in their respective repositories.
+This repository contains the Implementations landing page, ecosystem index, and top-level navigation. Individual projects maintain their own documentation in a `docs/` folder in their respective repositories.
 
 ## Structure
 
@@ -10,7 +10,7 @@ This repository contains the Implementations landing page, ecosystem index, and 
 - `md/lang/en-US/` contains the default-language directory pages.
 - The Ecosystem navigation groups implementations by programming language.
 
-To add a library, list it under the appropriate language in the manifest and ecosystem pages, and configure its documentation source in the website repository. Temporary directory entries at library routes are replaced by the library's own documentation when its source becomes available.
+To add a project, list it under the appropriate language in the manifest and ecosystem pages, and configure its documentation source in the website repository. Temporary directory entries at project routes are replaced by the project's own documentation when its source becomes available.
 
 ## License
 

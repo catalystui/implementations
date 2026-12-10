@@ -17,5 +17,6 @@ The CatalystUI ecosystem consists of libraries and tools that provide reusable i
 | Project | Description |
 | --- | --- |
 | [Internationalization](/implementations/lib-i18n-csharp/) | Internationalization and localization support for .NET applications. |
+| [Catalyst C# Compiler (CCSC)](/implementations/ccsc/) | Compiler for an unmanaged subset of C#, producing LLVM IR and native machine code without a mandatory managed runtime. |
 
 [View C# implementations](/ecosystem/csharp/)

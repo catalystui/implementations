@@ -8,8 +8,8 @@ Each project has its own purpose and may be used independently or alongside othe
 
 ## Explore the Ecosystem
 
-The [Ecosystem](/ecosystem/) organizes CatalystUI projects by programming language. Each library provides its own documentation, including its installation instructions, supported features, and API reference as they become available.
+The [Ecosystem](/ecosystem/) organizes CatalystUI projects by programming language. Each project provides its own documentation, including installation instructions, supported features, and relevant reference material as it becomes available.
 
 ## Documentation
 
-Implementation documentation is maintained alongside the source code of each library. Where versioned documentation is available, the version selector allows you to view documentation for the corresponding release.
+Implementation documentation is maintained alongside the source code of each project. Where versioned documentation is available, the version selector allows you to view documentation for the corresponding release.
